@@ -26,7 +26,7 @@ def hitung_biaya(kendaraan):
 
 def data_parkiran():
     sisa = parkir_tersedia(data_parkir)
-    print(f"slot parkiran tersisa: {sisa}/{kapasitas_pakir}")
+    print(f"slot parkiran tersisa: {sisa}/{kapasitas_pakir}\n")
 
     print(" Kendaraan yang terpakir:")
     for kendaraan in data_parkir:
@@ -35,3 +35,19 @@ def data_parkiran():
         jam_masuk = kendaraan['jam masuk']
 
         print(f"{nopol} | {jenis} | {jam_masuk}")
+
+def cari_kendaraan():
+    find=False
+    while True:
+        nopol = input("Masukkan Nopol Kendaraan: ").upper().strip()
+        if nopol == "0":
+            break
+        for kendaraan in data_parkir:
+            if kendaraan['nopol'] == nopol:
+                print(f"kendaraan dengan nopol: {kendaraan['nopol']}, {kendaraan['jenis']}, Ditemukan! \nTerparkir Sejak: {kendaraan['jam masuk']}")
+                find= True
+                break    
+        if find == True:
+            break
+        else:
+            print("tidak ada kendaraan yng dimaksud!")   

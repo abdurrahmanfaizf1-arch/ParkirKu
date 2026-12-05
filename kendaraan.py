@@ -61,7 +61,7 @@ def kendaraan_keluar(data_parkir):
         nopol_keluar = input("Nopol Kendaraan:  ").upper().strip()
         if nopol_keluar == "0":
             print("kembali ke menu utama")
-            return
+            break
 
         kendaraan_keluar = None
         for kendaraan in data_parkir:

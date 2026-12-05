@@ -37,7 +37,11 @@ def menu_utama():
             parkiran.data_parkiran()
             print("\n" + "=" *45 )
         elif pilihan == "4":
-            print("Mencari Kendaraan")
+            print("\n" + "=" * 45 )
+            print("                DATA PARKIRAN")  
+            print("="* 45 )
+            parkiran.cari_kendaraan()
+            print("\n" + "=" *45 )
         elif pilihan == "5":
             print("Membaca Riwayat Parkir")
         elif pilihan == "6":
