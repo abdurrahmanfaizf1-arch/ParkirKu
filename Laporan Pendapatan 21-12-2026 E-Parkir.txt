@@ -1,0 +1,25 @@
+============================================================
+                 LAPORAN PENDAPATAN PARKIR                                            E-PARKIR                          ============================================================
+Tanggal: 21-12-2026
+
+RINGKASAN TRANSAKSI
+------------------------------------------------------------
+Total Transaksi  : 1
+Jumlah Motor     : 0
+Jumlah Mobil     : 1
+Total Pendapatan : Rp4,000
+
+RINCIAN TRANSAKSI
+------------------------------------------------------------
+
+Transaksi ke-1
+    Nomor Polisi   : B12341P
+    Jenis          : Mobil
+    Jam Masuk      : 10:23:03
+    Jam Keluar     : 10:23:09
+    Durasi         : 6 detik
+    Biaya          : Rp4,000
+------------------------------------------------------------
+                      
+LAPORAN SELESAI                      
+============================================================

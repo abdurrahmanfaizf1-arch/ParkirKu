@@ -4,49 +4,52 @@ import parkiran
 def menu_utama():
     while True:
         print("\n" + "=" * 45)
-        print("                 E-PARKIR\n      SISTEM MANAJEMEN PARKIR DIGITAL")
+        print(f"{"E-PARKIR".center(45)}\n{"SISTEM MANAJEMEN PARKIR DIGITAL".center(45)}")
         print("\n" + "=" * 45 + "\n menu:")
         print("1. Kendaraan Masuk")
         print("2. Kendaraan Keluar")
         print(f"3. Data Parkir (aktif dan slot tersedia) ")
         print("4. Cari Kendaraan")
-        print("5. Riwayat Parkir")
-        print("6. Laporan Pendapatan")
+        print("5. Laporan Pendapatan")
         print("0. Keluar")
 
         print("=" * 45)
 
 
         pilihan = input("Pilih Menu:  ")
+        print(f"{"-"*45} \n")
         if pilihan == "1":
             print("\n" + "=" * 45 )
-            print("            CATAT KENDARAAN MASUK")  
+            print("CATAT KENDARAAN MASUK".center(45))  
             print("=" *45 )          
             kendaraan.kendaraan_masuk(parkiran.data_parkir)
             print("\n" + "="*45 )
         elif pilihan == "2":
             print("\n" + "=" * 45 )
-            print("           TAGIH KENDARAAN KELUAR")  
+            print("TAGIH KENDARAAN KELUAR".center(45))  
             print("=" *45 )
             kendaraan.kendaraan_keluar(parkiran.data_parkir)
             print("\n" + "="*45 )
         elif pilihan == "3":
             print("\n" + "=" * 45 )
-            print("                DATA PARKIRAN")  
+            print("DATA PARKIRAN".center(45))  
             print("="* 45 )
             parkiran.data_parkiran()
             print("\n" + "=" *45 )
         elif pilihan == "4":
             print("\n" + "=" * 45 )
-            print("                DATA PARKIRAN")  
+            print("CARI KENDARAAN".center(45))  
             print("="* 45 )
             parkiran.cari_kendaraan()
             print("\n" + "=" *45 )
         elif pilihan == "5":
-            print("Membaca Riwayat Parkir")
-        elif pilihan == "6":
-            print("Menampilkan Laporan Pendapatan Parkir")
+            print("\n" + "=" * 45 )
+            print("LAPORAN KEUANGAN".center(45))
+            print("="* 45 )
+            parkiran.laporan_pendapatan(parkiran.riwayat_parkir)
+            print("\n" + "=" *45 )
         elif pilihan == "0":
+            print("Keluar Dari Aplikasi")
             break
         else:
             print("Pilihan Tidak Tersedia!")
