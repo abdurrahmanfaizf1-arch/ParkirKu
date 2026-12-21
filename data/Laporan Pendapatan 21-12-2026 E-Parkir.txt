@@ -13,11 +13,11 @@ RINCIAN TRANSAKSI
 ------------------------------------------------------------
 
 Transaksi ke-1
-    Nomor Polisi   : B12341P
+    Nomor Polisi   : BM1111JP
     Jenis          : Mobil
-    Jam Masuk      : 10:23:03
-    Jam Keluar     : 10:23:09
-    Durasi         : 6 detik
+    Jam Masuk      : 10:47:03
+    Jam Keluar     : 10:47:08
+    Durasi         : 5 detik
     Biaya          : Rp4,000
 ------------------------------------------------------------
                       

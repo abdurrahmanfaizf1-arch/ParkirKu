@@ -1,5 +1,4 @@
-import kendaraan
-import parkiran
+from modul import kendaraan, parkiran
 
 def menu_utama():
     while True:

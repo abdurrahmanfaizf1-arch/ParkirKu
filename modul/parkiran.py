@@ -1,6 +1,7 @@
 import time
 import random
 import datetime
+import os
 data_parkir = []
 riwayat_parkir = []
 kapasitas_pakir = 5
@@ -93,10 +94,11 @@ def laporan_pendapatan(riwayat_parkir):
 
     #nama fiel laporn
     nama_file = f"Laporan Pendapatan {kalender} E-Parkir.txt"
+    lokasi_file = os.path.join("data", nama_file)
 
     #bikin file laporan
     try:
-        with open(nama_file, "w", encoding="utf-8") as isi:
+        with open(lokasi_file, "w", encoding="utf-8") as isi:
 
             # Header laporan
             isi.write("=" * 60 + "\n")

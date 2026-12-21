@@ -1,5 +1,5 @@
 import time
-import parkiran
+from modul import parkiran
 
 def kendaraan_masuk(data_parkir):
     #Cek Slot Parkir
