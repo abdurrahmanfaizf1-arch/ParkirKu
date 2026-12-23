@@ -2,9 +2,12 @@ from modul import kendaraan, parkiran
 
 def menu_utama():
     while True:
+        #Header aplikasi
         print("\n" + "=" * 45)
         print(f"{"E-PARKIR".center(45)}\n{"SISTEM MANAJEMEN PARKIR DIGITAL".center(45)}")
         print("\n" + "=" * 45 + "\n menu:")
+
+        #tampilkan pilihan menu
         print("1. Kendaraan Masuk")
         print("2. Kendaraan Keluar")
         print(f"3. Data Parkir (aktif dan slot tersedia) ")
@@ -14,7 +17,7 @@ def menu_utama():
 
         print("=" * 45)
 
-
+        #minta input menu
         pilihan = input("Pilih Menu:  ")
         print(f"{"-"*45} \n")
         if pilihan == "1":

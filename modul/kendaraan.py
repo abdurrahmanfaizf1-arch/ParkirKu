@@ -8,7 +8,7 @@ def kendaraan_masuk(data_parkir):
         print("               PARKIRAN PENUH!")
         return
 
-    #cek apakah kendaraan ada di parkiran
+    #minta input nopol, lalu cek apakah kendaraan ada di parkiran
     while True:
         nopol = input("Masukkan Plat Nomor Kendaraan:  ").upper().strip()
         if nopol == "0":
@@ -19,6 +19,7 @@ def kendaraan_masuk(data_parkir):
             if kendaraan['nopol'] == nopol:
                 print("Kendaraan Sudah di Parkiran!\n")
                 sama=True
+                break
         if sama==False:
             break      
 
@@ -72,14 +73,15 @@ di kendaraan anda!
 """)
 
 def kendaraan_keluar(data_parkir):
-    #cari kendaraan
+    #minta input nomor karcis
     while True:
         try:
             karcis=int(input("Masukkan Nomor Karcis:  "))
             if karcis == 0:
                 print("kembali ke menu utama")
                 return
-
+            
+            #cek apakah kendaraan ada
             kendaraan_keluar = None
             for kendaraan in data_parkir:
                 if kendaraan['nomor karcis'] == karcis:
@@ -112,10 +114,9 @@ Durasi         : {kendaraan_keluar['durasi']:.0f} detik
 Biaya          : Rp.{kendaraan_keluar['biaya']:,.0f}
 """)
     print(f"\n{"----- terimakasih, hati-hati dijalan -----".center(45)}")
-
+    print(f"{"-"*45}\n")
     #simpan riwayat transaksi
     parkiran.riwayat_parkir.append(kendaraan_keluar.copy())
 
     #hapus kendaraan dari list
     data_parkir.remove(kendaraan_keluar)
-    print(f"{"-"*45}\n")

@@ -11,26 +11,31 @@ def parkir_tersedia(data_parkir):
     return sisa
 
 def hitung_biaya(kendaraan):
+    #tentukan tarif berdasarkan jenis kendaraan
     if kendaraan['jenis'] == "Motor":
                 tarif_parkir = 2000
     elif kendaraan['jenis'] == "Mobil":
                 tarif_parkir = 4000
+                
     #hitung waktu parkir
     waktu_keluar = time.time()
     jam_keluar = time.strftime("%H:%M:%S", time.localtime(waktu_keluar))
     durasi_parkir = waktu_keluar - kendaraan['waktu masuk']
+
     #BIAYA PARKIR PER 10DETIK (UNTUK SIMULASI) : +1000 tiap 10detik
     biaya_parkir = tarif_parkir + (durasi_parkir//10 *1000)
-
      #BIAYA PARKIR PER JAM (UNTUK NYATA) : +1000 tiap jam
     #biaya_parkir = tarif_parkir + (durasi_parkir//3600*1000)
+
     hasil = jam_keluar, durasi_parkir, biaya_parkir
     return hasil
 
 def data_parkiran():
+    #tampilkan status parkiran yang tersedia
     sisa = parkir_tersedia(data_parkir)
     print(f"slot parkiran tersisa: {sisa}/{kapasitas_pakir}\n")
 
+    #tampilkan rincian parkiran saat ini
     print(" Kendaraan yang terpakir:")
     for kendaraan in data_parkir:
         nopol = kendaraan['nopol']
@@ -58,6 +63,7 @@ def cari_kendaraan():
 
 def generate_nomor_karcis(data_parkir):
     while True:
+        #buat 3 digit random
         nomor_karcis = random.randint(100, 999)
 
         # Periksa apakah nomor karcis sudah digunakan
@@ -129,9 +135,11 @@ def laporan_pendapatan(riwayat_parkir):
                 isi.write(f"    Biaya          : Rp{kendaraan['biaya']:,.0f}\n")
                 isi.write("-" * 60 + "\n")
 
+            #footer
             isi.write("\nLAPORAN SELESAI".center(60) + "\n")
             isi.write("=" * 60 + "\n")
 
+        #tampilkan status pembuatan file di terminal
         print("\nLaporan berhasil dibuat!")
         print(f"Nama file disimpan: {nama_file}")
 

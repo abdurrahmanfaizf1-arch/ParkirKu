@@ -1,0 +1,52 @@
+============================================================
+                 LAPORAN PENDAPATAN PARKIR                                            E-PARKIR                          ============================================================
+Tanggal: 24-12-2026
+
+RINGKASAN TRANSAKSI
+------------------------------------------------------------
+Total Transaksi  : 4
+Jumlah Motor     : 2
+Jumlah Mobil     : 2
+Total Pendapatan : Rp47,000
+
+RINCIAN TRANSAKSI
+------------------------------------------------------------
+
+Transaksi ke-1
+    Nomor Polisi   : BM1234ABH
+    Jenis          : Motor
+    Jam Masuk      : 02:18:55
+    Jam Keluar     : 02:19:35
+    Durasi         : 41 detik
+    Biaya          : Rp6,000
+------------------------------------------------------------
+
+Transaksi ke-2
+    Nomor Polisi   : BM1111UIN
+    Jenis          : Mobil
+    Jam Masuk      : 02:21:36
+    Jam Keluar     : 02:22:46
+    Durasi         : 70 detik
+    Biaya          : Rp11,000
+------------------------------------------------------------
+
+Transaksi ke-3
+    Nomor Polisi   : F4555TE
+    Jenis          : Motor
+    Jam Masuk      : 02:21:16
+    Jam Keluar     : 02:22:55
+    Durasi         : 99 detik
+    Biaya          : Rp11,000
+------------------------------------------------------------
+
+Transaksi ke-4
+    Nomor Polisi   : BM1234ABH
+    Jenis          : Mobil
+    Jam Masuk      : 02:20:34
+    Jam Keluar     : 02:23:10
+    Durasi         : 156 detik
+    Biaya          : Rp19,000
+------------------------------------------------------------
+                      
+LAPORAN SELESAI                      
+============================================================
